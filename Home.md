@@ -1,1 +1,1 @@
-przypominam o potwierdzeniu zapoznania sie z regulaminem
+przypominam o potwierdzeniu zapoznania sie z regulaminem!
